@@ -1,0 +1,1 @@
+![Before.refactoring/green_stock.2017.png](https://github.com/josephthomas08/stock-analysis/blob/main/Before%20refactoring/green_stock.2017.png)
